@@ -1,3 +1,4 @@
+Medical Visualizer
 🩺 Medical Data Visualizer
 Proyek ini bertujuan untuk menganalisis dan memvisualisasikan data pemeriksaan medis untuk mengidentifikasi hubungan antara fitur-fitur seperti pengukuran tubuh, hasil tes darah, dan gaya hidup dengan risiko penyakit kardiovaskular. Proyek ini diselesaikan sebagai bagian dari kursus FreeCodeCamp "Data Analysis with Python".
 
